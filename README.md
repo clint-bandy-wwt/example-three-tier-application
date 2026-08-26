@@ -118,6 +118,29 @@ terraform apply -var="project_id=my-project" \
 
 After apply, `terraform output web_url` gives the public URL.
 
+
+## 😄 Developer Jokes
+
+1. **Why do three-tier applications never get lonely?** Because they always have layers to talk to! 🎭
+
+2. **What did the frontend say to the API?** "I need some data... and fast!" The API replied: "Sorry, I'm still waiting for the database." 🏃‍♂️
+
+3. **Why did the DevOps engineer go to the therapist?** They had too many layers of emotional baggage to work through! 🧠
+
+4. **How many full-stack developers does it take to change a lightbulb?** Just one, but they'll spend three hours creating a Docker image to do it. 🐳
+
+5. **Why do database admins never read stories?** Because they're tired of all the layers and subplots! 📚
+
+6. **What's the difference between a three-tier application and a wedding cake?** Nobody cries when you delete a layer of the application! 🍰
+
+7. **Why did the programmer quit his job at the REST API?** He didn't get any resources! 📦
+
+8. **How is a three-tier application like a sandwich?** If the middle layer (API) is bad, the whole thing falls apart! 🥪
+
+9. **Why do PostgreSQL databases make terrible comedians?** Because their jokes have too many schemas and not enough punchlines! 📖
+
+10. **What do you call a three-tier application that's not working?** A two-tier application... the users only see the top layer of frustration! 😤
+
 ## Database migrations
 
 Migrations live in `src/db/migrations/` and use [node-pg-migrate](https://salsita.github.io/node-pg-migrate/).
